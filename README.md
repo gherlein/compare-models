@@ -283,3 +283,9 @@ clock stops.
 
 *Built with AI in the loop. "Works for me" is the whole guarantee — check your
 own biases, fork freely, and don't cite a single-trial ranking.*
+
+## Write-ups
+
+I wrote about this on my blog:
+
+- [Right, But It Wouldn't Stop: Turning Thinking Off in the Agent Loop](https://blog.herlein.com/post/compare-models-thinking-off/)
